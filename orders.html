@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>喂食人员接单 - 饭点到家</title>
+    <meta name="theme-color" content="#fff0ed" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="orders">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">饭</span><span>饭点到家</span></a>
+      <nav class="nav-tabs"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></nav>
+    </header>
+    <main class="page-grid">
+      <aside class="panel worker-panel">
+        <img class="avatar-photo" src="assets/sitter-card.svg" alt="照护员头像" />
+        <h1>陈予安</h1>
+        <p>认证照护员 · 今日可接 4 单</p>
+        <div class="metric-grid"><div><strong>4.96</strong><span>评分</span></div><div><strong>186</strong><span>完成订单</span></div><div><strong>12 min</strong><span>平均接单</span></div></div>
+        <button class="toggle-button is-on" id="availableNow" type="button" aria-pressed="true">可接单</button>
+      </aside>
+      <section>
+        <div class="section-heading"><p class="eyebrow">接单大厅</p><h1>附近可接订单</h1></div>
+        <div class="order-list">
+          <article class="panel order-card" data-order="栗子" data-price="81">
+            <div class="order-topline"><span class="tag">距你 1.8 km</span><strong>¥81</strong></div>
+            <h2>栗子 · 猫咪 · 清洁加护</h2>
+            <p>今天 18:30 · 静安区万航渡路 · 30 分钟</p>
+            <div class="chip-row"><span>慢热怕生</span><span>留意门缝</span><span>猫砂盆在阳台</span></div>
+            <div class="secure-note">门锁信息已加密，接单成功后限时可见。</div>
+            <button class="accept-button" type="button">接单</button>
+          </article>
+          <article class="panel order-card" data-order="豆包" data-price="104">
+            <div class="order-topline"><span class="tag">距你 2.4 km</span><strong>¥104</strong></div>
+            <h2>豆包 · 狗狗 · 陪伴安抚</h2>
+            <p>明天 08:00 · 长宁区愚园路 · 45 分钟</p>
+            <div class="chip-row"><span>亲人活泼</span><span>先遛 8 分钟</span><span>使用慢食碗</span></div>
+            <div class="secure-note">详细住址接单后展示，服务结束自动隐藏。</div>
+            <button class="accept-button" type="button">接单</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <dialog class="confirm-dialog" id="acceptDialog"><h2>接单成功</h2><p id="acceptDialogText">订单已加入你的今日行程。</p><button id="closeAcceptDialog" type="button">查看行程</button></dialog>
+    <footer class="bottom-nav"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

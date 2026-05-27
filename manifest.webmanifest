@@ -1,0 +1,19 @@
+{
+  "name": "饭点到家",
+  "short_name": "饭点到家",
+  "description": "宠物上门喂食、接单和分享 App",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3ec",
+  "theme_color": "#fff0ed",
+  "icons": [
+    {
+      "src": "assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

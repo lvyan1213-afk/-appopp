@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>注册认证 - 饭点到家</title>
+    <meta name="theme-color" content="#fff0ed" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="register">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">饭</span><span>饭点到家</span></a>
+      <nav class="nav-tabs"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></nav>
+    </header>
+    <main class="page-grid narrow">
+      <section>
+        <div class="section-heading"><p class="eyebrow">注册认证</p><h1>创建安全可信的服务账户</h1></div>
+        <form class="panel form-panel" id="registerForm" novalidate>
+          <div class="role-switch">
+            <label><input type="radio" name="role" value="owner" checked />宠物主人</label>
+            <label><input type="radio" name="role" value="sitter" />喂食人员</label>
+          </div>
+          <div class="field-grid">
+            <label>姓名<input id="realName" name="realName" placeholder="请输入真实姓名" required /></label>
+            <label>手机号<input id="phone" name="phone" placeholder="11 位手机号" inputmode="numeric" maxlength="11" required /></label>
+          </div>
+          <div class="field-grid">
+            <label>身份证号码<input id="idNumber" name="idNumber" placeholder="18 位身份证号码" maxlength="18" required /></label>
+            <label>短信验证码<input id="smsCode" name="smsCode" placeholder="输入 6 位验证码" inputmode="numeric" maxlength="6" required /></label>
+          </div>
+          <div class="verify-row">
+            <button class="secondary-button" id="sendCode" type="button">发送验证码</button>
+            <span id="codeHint">验证码仅用于当前注册验证。</span>
+          </div>
+          <label class="check-row"><input id="privacyAgree" type="checkbox" required />同意实名认证、隐私保护和服务安全规则</label>
+          <div class="privacy-box">
+            <strong>隐私与安全</strong>
+            <p>身份证号和电话仅用于实名验证、风控与必要联络；页面只展示脱敏信息，敏感字段不会进入公开主页、评价或订单列表。</p>
+          </div>
+          <button class="submit-button" type="submit">完成注册</button>
+          <p class="form-message" id="registerMessage" role="status"></p>
+        </form>
+      </section>
+      <aside class="panel summary-card">
+        <img class="summary-photo" src="assets/sitter-card.svg" alt="注册认证图片" />
+        <h2>验证规则</h2>
+        <ul class="clean-list">
+          <li>手机号需为 11 位大陆手机号码。</li>
+          <li>身份证号码需符合 18 位基本格式。</li>
+          <li>验证码演示值为 123456。</li>
+          <li>敏感信息默认脱敏展示。</li>
+        </ul>
+      </aside>
+    </main>
+    <footer class="bottom-nav"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

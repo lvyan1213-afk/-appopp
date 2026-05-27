@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>宠物分享 - 饭点到家</title>
+    <meta name="theme-color" content="#fff0ed" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="share">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">饭</span><span>饭点到家</span></a>
+      <nav class="nav-tabs"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></nav>
+    </header>
+    <main>
+      <section class="page-section">
+        <div class="section-heading cute-heading">
+          <p class="eyebrow">宠物朋友圈</p>
+          <h1>今天也被它们可爱到。</h1>
+        </div>
+        <form class="panel share-composer" id="shareForm">
+          <img id="sharePreview" src="assets/dog-bowl.svg" alt="分享图片预览" />
+          <label>分享一句话<textarea id="shareText" rows="2" placeholder="记录今天的饭点、表情包或照护小瞬间">栗子今天乖乖吃完晚餐，还主动蹭了照护员的手。</textarea></label>
+          <div class="share-actions">
+            <label class="upload-box"><input id="sharePhoto" type="file" accept="image/*" /><span>上传照片</span></label>
+            <button class="submit-button" type="submit">发布分享</button>
+          </div>
+        </form>
+        <div class="feed-grid" id="feedGrid">
+          <article class="panel feed-card">
+            <img src="assets/cat-room.svg" alt="栗子的分享照片" />
+            <div><strong>栗子</strong><span>18:42 · 清洁加护报告</span></div>
+            <p>饭碗清空，饮水正常。今天先躲到沙发后面，三分钟后出来闻手。</p>
+          </article>
+          <article class="panel feed-card">
+            <img src="assets/dog-bowl.svg" alt="豆包的分享照片" />
+            <div><strong>豆包</strong><span>08:18 · 饭前散步</span></div>
+            <p>先下楼闻了树，再回来用慢食碗吃饭，情绪稳定。</p>
+          </article>
+          <article class="panel feed-card">
+            <img src="assets/sitter-card.svg" alt="照护员分享照片" />
+            <div><strong>陈予安</strong><span>照护员小记</span></div>
+            <p>慢热宠物不要急着靠近，先让它选择距离，通常会顺很多。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="bottom-nav"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

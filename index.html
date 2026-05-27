@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>饭点到家 - 宠物上门喂食</title>
+    <meta name="theme-color" content="#fff0ed" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">饭</span>
+        <span>饭点到家</span>
+      </a>
+      <nav class="nav-tabs" aria-label="主要页面">
+        <a href="book.html">预约</a>
+        <a href="orders.html">接单</a>
+        <a href="share.html">分享</a>
+        <a href="mine.html">我的</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-page">
+        <div class="hero-copy">
+          <p class="eyebrow">附近照护员 · 今日可约</p>
+          <h1>饭点不缺席，毛孩子有人宠。</h1>
+          <p>给猫狗、鸟类、爬宠和更多小伙伴安排上门喂食、换水、清洁和陪伴。</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="book.html">去预约</a>
+            <a class="ghost-action" href="share.html">看分享</a>
+          </div>
+        </div>
+        <div class="pet-collage" aria-label="宠物服务图片">
+          <img class="photo-main" src="assets/cat-room.svg" alt="猫咪在家等待喂食" />
+          <img class="photo-side" src="assets/dog-bowl.svg" alt="狗狗和食盆" />
+        </div>
+      </section>
+
+      <section class="status-band">
+        <div>
+          <strong>42 min</strong>
+          <span>平均响应</span>
+        </div>
+        <div>
+          <strong>4.92</strong>
+          <span>双向评分</span>
+        </div>
+        <div>
+          <strong>96%</strong>
+          <span>当日可排</span>
+        </div>
+      </section>
+
+      <section class="feature-grid">
+        <article>
+          <h2>预约</h2>
+          <p>填写宠物档案、上传照片、选择套餐和上门时间。</p>
+        </article>
+        <article>
+          <h2>接单</h2>
+          <p>照护员查看附近订单、宠物性格和风险提示后接单。</p>
+        </article>
+        <article>
+          <h2>分享</h2>
+          <p>像朋友圈一样记录晒宠、喂食报告和可爱瞬间。</p>
+        </article>
+      </section>
+    </main>
+
+    <dialog class="auth-dialog" id="authDialog">
+      <div class="auth-visual">
+        <img src="assets/cat-room.svg" alt="宠物登录图片" />
+      </div>
+      <h2>先选择你的身份</h2>
+      <p>登录或注册后，系统会按宠物主人和照护员展示不同功能。</p>
+      <div class="role-switch auth-role">
+        <label><input type="radio" name="entryRole" value="owner" checked />宠物主人</label>
+        <label><input type="radio" name="entryRole" value="sitter" />照护员</label>
+      </div>
+      <div class="auth-actions">
+        <button class="submit-button" id="loginEntry" type="button">登录</button>
+        <a class="secondary-button" href="register.html">注册</a>
+      </div>
+      <button class="text-button" id="skipAuth" type="button">先逛逛</button>
+    </dialog>
+
+    <footer class="bottom-nav">
+      <a href="book.html">预约</a>
+      <a href="orders.html">接单</a>
+      <a href="share.html">分享</a>
+      <a href="mine.html">我的</a>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

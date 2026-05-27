@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>预约上门 - 饭点到家</title>
+    <meta name="theme-color" content="#fff0ed" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="book">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">饭</span><span>饭点到家</span></a>
+      <nav class="nav-tabs" aria-label="主要页面">
+        <a href="book.html">预约</a>
+        <a href="orders.html">接单</a>
+        <a href="share.html">分享</a>
+        <a href="mine.html">我的</a>
+      </nav>
+    </header>
+
+    <main class="page-grid">
+      <section>
+        <div class="section-heading">
+          <p class="eyebrow">宠物主人发单</p>
+          <h1>预约下一次上门喂食</h1>
+        </div>
+        <form class="panel form-panel" id="bookingForm">
+          <div class="field-grid">
+            <label>宠物昵称<input name="petName" id="petName" value="栗子" /></label>
+            <label>宠物类型<select name="petType"><option>猫咪</option><option>狗狗</option><option>猫狗同住</option><option>鸟类</option><option>爬虫类</option><option>其他</option></select></label>
+          </div>
+          <div class="upload-panel">
+            <div>
+              <strong>宠物照片</strong>
+              <p>上传一张近照，照护员更容易确认宠物和状态。</p>
+            </div>
+            <label class="upload-box">
+              <input id="petPhoto" name="petPhoto" type="file" accept="image/*" />
+              <span>选择图片</span>
+            </label>
+            <img id="petPreview" src="assets/cat-room.svg" alt="宠物照片预览" />
+          </div>
+          <div class="field-grid">
+            <label>日期<input id="visitDate" name="visitDate" type="date" /></label>
+            <label>时间<input name="visitTime" type="time" value="18:30" /></label>
+          </div>
+          <div class="field-grid">
+            <label>停留时长<select id="duration" name="duration"><option value="20">20 分钟</option><option value="30" selected>30 分钟</option><option value="45">45 分钟</option><option value="60">60 分钟</option></select></label>
+            <label>上门地址<input name="address" value="静安区 万航渡路 88 号" /></label>
+          </div>
+          <div class="field-grid">
+            <label>宠物性格特点<select id="personality" name="personality"><option>慢热怕生</option><option>亲人活泼</option><option>胆小易躲</option><option>护食警惕</option></select></label>
+            <label>注意等级<select id="riskLevel" name="riskLevel"><option>普通照护</option><option>需要轻声接近</option><option>不可强行抱起</option><option>需二次确认门窗</option></select></label>
+          </div>
+          <fieldset class="plan-picker">
+            <legend>服务套餐</legend>
+            <label class="plan-card"><input type="radio" name="plan" value="basic" checked /><span><strong>基础喂食</strong><small>喂粮、换水、拍照</small></span><b>¥49</b></label>
+            <label class="plan-card"><input type="radio" name="plan" value="clean" /><span><strong>清洁加护</strong><small>含铲屎、清理食盆</small></span><b>¥69</b></label>
+            <label class="plan-card"><input type="radio" name="plan" value="comfort" /><span><strong>陪伴安抚</strong><small>含互动陪伴和状态记录</small></span><b>¥89</b></label>
+          </fieldset>
+          <div class="field-grid">
+            <label class="check-row"><input id="photoReport" type="checkbox" checked />照片报告</label>
+            <label class="check-row"><input id="keyPickup" type="checkbox" />钥匙交接</label>
+          </div>
+          <label>需要注意的地方<textarea name="notes" rows="3">罐头在厨房第二层，栗子怕陌生人，请先蹲下等它靠近。进出门留意门缝，它听到电梯声会往门口跑。</textarea></label>
+
+          <div class="privacy-box">
+            <div>
+              <strong>门锁与隐私信息</strong>
+              <p>仅接单成功后向照护员限时展示；默认脱敏，不进入评价和公开主页。</p>
+            </div>
+            <label>门锁/钥匙说明<input id="lockInfo" name="lockInfo" type="password" value="门锁密码 2580，钥匙放在一楼前台密封袋" autocomplete="off" /></label>
+            <button class="secondary-button" id="toggleLock" type="button">显示 10 秒</button>
+          </div>
+
+          <button class="submit-button" type="submit">确认预约</button>
+        </form>
+      </section>
+
+      <aside class="panel summary-card">
+        <img class="summary-photo" src="assets/cat-room.svg" alt="猫咪档案图片" />
+        <h2>订单摘要</h2>
+        <dl class="price-list">
+          <div><dt>套餐</dt><dd id="summaryPlan">基础喂食</dd></div>
+          <div><dt>时长</dt><dd id="summaryDuration">30 分钟</dd></div>
+          <div><dt>上门费</dt><dd>¥12</dd></div>
+          <div><dt>性格提醒</dt><dd id="summaryCaution">慢热怕生 · 普通照护</dd></div>
+          <div class="total-row"><dt>合计</dt><dd id="summaryTotal">¥61</dd></div>
+        </dl>
+      </aside>
+    </main>
+
+    <dialog class="confirm-dialog" id="confirmDialog">
+      <h2>预约已生成</h2>
+      <p id="dialogText">照护员会在 10 分钟内确认。</p>
+      <button id="closeDialog" type="button">知道了</button>
+    </dialog>
+    <footer class="bottom-nav"><a href="book.html">预约</a><a href="orders.html">接单</a><a href="share.html">分享</a><a href="mine.html">我的</a></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
